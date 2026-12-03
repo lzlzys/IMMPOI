@@ -1,0 +1,27 @@
+# Optimal configuration for Yelp-NO (Section V-C & V-H)
+dataset_name: no
+data_dir: data/no
+output_dir: checkpoints/no
+
+embedding_dim: 64
+user_poi_layers: 2
+poi_poi_layers: 1
+geo_layers: 2
+ggnn_steps: 2
+knn_k: 10
+geo_threshold_km: 1.0
+max_seq_len: 50
+
+epochs: 1000
+batch_size: 2048
+eval_batch_size: 256
+lr: 0.001
+weight_decay: 1.0e-4
+patience: 20
+
+# Optimal loss trade-off weights for NO (Section V-C & V-H)
+lambda_weight: 0.3
+gamma_weight: 0.4
+temperature: 0.2
+
+seed: 42

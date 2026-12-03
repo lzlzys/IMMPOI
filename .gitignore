@@ -1,0 +1,38 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Checkpoints, logs, and datasets
+checkpoints/
+outputs/
+logs/
+runs/
+*.pt
+*.pth
+*.ckpt
+*.log
+*.npy
+
+# Keep data folder placeholder but ignore large datasets
+data/*
+!data/.gitkeep

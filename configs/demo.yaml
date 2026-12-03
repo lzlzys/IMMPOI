@@ -1,0 +1,26 @@
+# Lightweight configuration for quick end-to-end execution on synthetic demo data
+dataset_name: demo
+data_dir: data/demo
+output_dir: checkpoints/demo
+
+embedding_dim: 64
+user_poi_layers: 2
+poi_poi_layers: 1
+geo_layers: 2
+ggnn_steps: 2
+knn_k: 10
+geo_threshold_km: 1.0
+max_seq_len: 30
+
+epochs: 20
+batch_size: 128
+eval_batch_size: 128
+lr: 0.001
+weight_decay: 1.0e-4
+patience: 10
+
+lambda_weight: 0.3
+gamma_weight: 0.3
+temperature: 0.2
+
+seed: 42

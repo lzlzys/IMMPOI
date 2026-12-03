@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=65.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "immpoi"
+version = "1.0.0"
+description = "IMMPOI: An Interest-Aware Multimodal Adaptive Fusion Framework for POI Recommendations (IEEE TMM 2026)"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+authors = [
+    {name = "Zunlong Liu"},
+    {name = "Yang Xu"},
+    {name = "Lei Zhu"},
+    {name = "Jingwei Ma"},
+    {name = "Jingjing Li"},
+]
+dependencies = [
+    "torch>=2.0.0",
+    "numpy>=1.23.0",
+    "PyYAML>=6.0",
+    "tqdm>=4.65.0",
+    "transformers>=4.35.0",
+    "Pillow>=9.5.0",
+]
+
+[tool.setuptools.packages.find]
+include = ["immpoi*"]
